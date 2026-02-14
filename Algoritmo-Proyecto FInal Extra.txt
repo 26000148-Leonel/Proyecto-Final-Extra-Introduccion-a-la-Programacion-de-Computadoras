@@ -1,0 +1,82 @@
+Algoritmo
+1.Se declara la variable Opción como un String vacío.
+2.Se utiliza un While para ver si la Opción es diferente de Salir.
+3.Si en caso es diferente de Salir, ingresa al siguiente paso.
+4.Si en caso es Salir, sale del programa y termina.
+5.Definir el precio base.
+6.Definir los porcentajes de recargo por edad del asegurado.
+7.Definir los porcentajes de recargo por edad del cónyuge.
+8.Definir el porcentaje de recargo por la cantidad de hijos.
+9.Declarar variables a utilizar durante la ejecución del programa.
+10.Solicitar al asegurado su nombre.
+11.Solicitar al asegurado su edad.
+12.Declarar la edad del asegurado como un tipo de dato int.
+13.Consultar al asegurado si se encuentra casado.
+14.Si el asegurado si se encuentra casado consultar la edad del cónyuge.
+15.Declarar la edad del cónyuge como un tipo de datos int.
+16.Si no está casado seguir con el siguiente paso.
+17.Consultar al asegurado si tiene hijos.
+18.Si tiene hijos, consultar cuantos hijos tiene.
+19.Declarar la cantidad de hijos como un tipo de dato int.
+20.Si no tiene hijos seguir con el siguiente paso.
+21.Validar si el asegurado tiene una edad mayor o igual a 18 años, pero
+menor a 25 años.
+22.Si en caso el asegurado esta en ese rango, al precio inicial se le realiza
+un recargo del 10% sobre el precio base inicial.
+23.Se suma el recargo al recargo total.
+24.Si en caso no cumple esta condición, pasar a la siguiente.
+25.Validar si el asegurado tiene una edad mayor o igual a 25 años, pero
+menor a 50 años.
+26.Si en caso el asegurado está en ese rango, al precio inicial se le realiza
+un recargo del 20% sobre el precio base inicial.
+27.Se suma el recargo al recargo total.
+28.Si en caso no cumple esta condición, pasar a la siguiente.
+29.Validar si el asegurado tiene una edad mayor o igual a 50 años.
+30.Si en caso el asegurado está en ese rango, al precio inicial se le realiza
+un recargo del 30% sobre el precio base inicial.
+31.Se suma el recargo al recargo total.
+32.Se cierra condiciones para el asegurado.
+33.Se declara una nueva variable para el recargo de la cónyuge inicializada
+en 0.
+34.Validar si el cónyuge tiene una edad mayor o igual a 18 años, pero
+menor a 25 años.
+35.Si en caso el cónyuge está en ese rango, al precio inicial se le realiza un
+recargo del 10% sobre el precio base inicial.
+36.Se suma el recargo del cónyuge al recargo total.
+37.Si en caso no cumple esta condición, pasar a la siguiente.
+38.Validar si el cónyuge tiene una edad mayor o igual a 25 años, pero
+menor a 50 años.
+39.Si en caso el cónyuge está en ese rango, al precio inicial se le realiza un
+recargo del 20% sobre el precio base inicial.
+40.Se suma el recargo del cónyuge al recargo total.
+41.Si en caso no cumple esta condición, pasar a la siguiente.
+42.Validar si el cónyuge tiene una edad mayor o igual a 50 años.
+43.Si en caso el cónyuge está en ese rango, al precio inicial se le realiza un
+recargo del 30% sobre el precio base inicial.
+44.Se suma el recargo del cónyuge al recargo total.
+45.Se cierra condiciones para el cónyuge.
+46.Se declara una variable para el recargo de los hijos y se inicializa en 0.
+47.Si el asegurado tiene hijos.
+48.Se suma un 20% del precio inicial por cada hijo.
+49.Se suma el recargo de los hijos al recargo total.
+50.Se declararon variables a utilizar
+51.Se consulta si cuenta con alguna propiedad.
+52.Si responde que si, se consulta el numero de propiedades.
+53.Se convierte el numero de propiedades a entero.
+54.Se realiza el calculo sobre el recargo por propiedad y precio base, y se multiplica por el numero de propiedades
+55.Se suma al recargo total el recargo propiedad.
+56.Si en caso no tiene propiedades, se sigue con el programa.
+57.Se declararon variables a utilizar.
+58.Se consulta el salario.
+59.e convierte el salario a entero.
+60.Se calcula el 5% sobre el salario.
+61.Se suma al recargo total el recargo del salario
+62.Si en caso no cuenta con un salario pasar a la siguiente.
+63.Se suma al precio final el recargo total y el precio base.
+64.Se imprime el nombre del asegurado.
+65.Se imprime el recargo total.
+66.Se imprime el precio final.
+67.Se consulta si se desea salir o continuar.
+68.Ingresa la opción.
+69.Si ingresa salir, sale del programa.
+70.Si ingresa continuar vuelve al paso 6.
